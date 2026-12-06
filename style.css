@@ -1,0 +1,249 @@
+
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7f5;
+    color: #24332e;
+    line-height: 1.7;
+}
+
+/* Navigation */
+header {
+    width: 100%;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #183b35;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #b8d5c4;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 15px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #b8d5c4;
+}
+
+/* Home Section */
+.home {
+    min-height: 88vh;
+    padding: 70px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 65px;
+    background: #e4eee8;
+}
+
+.profile {
+    width: 260px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 7px solid #ffffff;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.home-content {
+    max-width: 600px;
+}
+
+.home-content h3 {
+    font-size: 23px;
+    color: #527c68;
+}
+
+.home-content h1 {
+    font-size: 48px;
+    color: #183b35;
+    margin: 5px 0;
+}
+
+.home-content h2 {
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.home-content p {
+    margin-bottom: 25px;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 11px 23px;
+    background: #285b4b;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background: #183b35;
+}
+
+/* General Sections */
+.section {
+    padding: 75px 12%;
+    text-align: center;
+}
+
+.section h1 {
+    color: #183b35;
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+.section h2 {
+    color: #285b4b;
+    margin: 30px 0 15px;
+}
+
+.section > p {
+    max-width: 850px;
+    margin: 0 auto 18px;
+}
+
+/* Personal Information */
+.info {
+    max-width: 700px;
+    margin: 20px auto 0;
+    padding: 25px;
+    text-align: left;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+/* Skills */
+.skill-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.skill-card {
+    background: #ffffff;
+    padding: 25px 18px;
+    border-radius: 12px;
+    border-bottom: 4px solid #80a992;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+}
+
+.skill-card h3 {
+    color: #285b4b;
+    margin-bottom: 10px;
+}
+
+/* Education and Experience */
+.experience {
+    max-width: 700px;
+    margin: 20px auto 35px;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.experience h3 {
+    color: #285b4b;
+    margin-bottom: 10px;
+}
+
+/* Contact */
+.contact {
+    background: #e4eee8;
+}
+
+.contact .btn {
+    margin-top: 12px;
+}
+
+/* Footer */
+footer {
+    padding: 22px;
+    text-align: center;
+    background: #183b35;
+    color: #ffffff;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 800px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    nav a {
+        margin: 0 5px;
+    }
+
+    .home {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .home-content h1 {
+        font-size: 38px;
+    }
+
+    .skill-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 520px) {
+    .skill-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 55px 7%;
+    }
+
+    .profile {
+        width: 210px;
+        height: 210px;
+    }
+}
